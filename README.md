@@ -1,22 +1,17 @@
-# Cricket Live Score Pro
+# Cricket Live Score Pro v2
 
-A beginner-friendly, single-file cricket scoring prototype.
+### Player and team management
+- Add hundreds of players individually or paste a bulk list.
+- Search the player library.
+- Click **+A** or **+B** to add a player to a team.
+- Remove or reassign players.
+- Player library and team selections are saved in the current browser.
 
-## Run it
-1. Download or clone this repository.
-2. Open `index.html` in Chrome, Edge, Firefox, or another modern browser.
-3. Enter two team names, player names (comma-separated), and the overs limit.
-4. Start scoring.
+### Preview
+Open `index.html` in a modern browser.
 
-## Publish with GitHub Pages
-1. Create a GitHub repository.
-2. Upload `index.html` and `README.md`.
-3. Open repository **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select branch `main` and folder `/ (root)`, then save.
+### Update an existing GitHub repository
+Upload the new `index.html` and `README.md` to the existing repository. If GitHub asks whether to replace the existing file, confirm. Then commit the changes. GitHub Pages will update after deployment.
 
-## Important limitations
-- Scores are saved in the current browser using local storage.
-- This prototype does not provide multi-device live syncing, user accounts, cloud database, official cricket rules validation, detailed batting/bowling scorecards, or public spectator links.
-- Extras are simplified: wides and no-balls add one run and do not count as legal balls; byes and leg-byes add one run and count as legal balls. A full scoring system should let the scorer enter the number of extra runs and distinguish dismissal types.
-- Test and validate thoroughly before using it for an official match.
+### Limitations
+This is a browser-only prototype. Data is stored locally and is not synchronized between devices. Scoring rules are simplified and need further development and testing before official use.
